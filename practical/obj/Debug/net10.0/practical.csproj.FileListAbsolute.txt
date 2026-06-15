@@ -1,0 +1,15 @@
+/home/youssef/projects/RouteTasks/OOP_ass3/practical/obj/Debug/net10.0/practical.GeneratedMSBuildEditorConfig.editorconfig
+/home/youssef/projects/RouteTasks/OOP_ass3/practical/obj/Debug/net10.0/practical.AssemblyInfoInputs.cache
+/home/youssef/projects/RouteTasks/OOP_ass3/practical/obj/Debug/net10.0/practical.AssemblyInfo.cs
+/home/youssef/projects/RouteTasks/OOP_ass3/practical/obj/Debug/net10.0/practical.csproj.CoreCompileInputs.cache
+/home/youssef/projects/RouteTasks/OOP_ass3/practical/obj/Debug/net10.0/practical.sourcelink.json
+/home/youssef/projects/RouteTasks/OOP_ass3/practical/bin/Debug/net10.0/practical
+/home/youssef/projects/RouteTasks/OOP_ass3/practical/bin/Debug/net10.0/practical.deps.json
+/home/youssef/projects/RouteTasks/OOP_ass3/practical/bin/Debug/net10.0/practical.runtimeconfig.json
+/home/youssef/projects/RouteTasks/OOP_ass3/practical/bin/Debug/net10.0/practical.dll
+/home/youssef/projects/RouteTasks/OOP_ass3/practical/bin/Debug/net10.0/practical.pdb
+/home/youssef/projects/RouteTasks/OOP_ass3/practical/obj/Debug/net10.0/practical.dll
+/home/youssef/projects/RouteTasks/OOP_ass3/practical/obj/Debug/net10.0/refint/practical.dll
+/home/youssef/projects/RouteTasks/OOP_ass3/practical/obj/Debug/net10.0/practical.pdb
+/home/youssef/projects/RouteTasks/OOP_ass3/practical/obj/Debug/net10.0/practical.genruntimeconfig.cache
+/home/youssef/projects/RouteTasks/OOP_ass3/practical/obj/Debug/net10.0/ref/practical.dll
